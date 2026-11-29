@@ -151,21 +151,31 @@ El CSV del domo contiene las lecturas que entrega el firmware. En el HMP60, el E
 - [`build/`](build/): artefactos de una compilación anterior, con rutas locales y componentes de terceros. Compila desde `domo.ino` para obtener firmware actualizado.
 - [`LICENSE`](LICENSE) y [`LICENSES/`](LICENSES/): alcance de las licencias y textos completos.
 
-## Licencias
 
-| Componente | Licencia | Alcance |
-| --- | --- | --- |
-| Hardware | **CERN-OHL-S-2.0** | Diseños propios y documentación de hardware en `dataloggerDomo/`. |
-| Software | **GPL-3.0-only** | Software propio y documentación general del proyecto. |
-| Firmware | **GPL-3.0-only** | `domo.ino` y código de firmware propio derivado. |
+## Licenciamiento propuesto — en revisión
 
-Consulta [LICENSE](LICENSE) para el alcance por componente y los textos completos de [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) y [GPL-3.0-only](LICENSES/GPL-3.0-only.txt). GPL se aplica **solo en su versión 3**, sin la opción «o cualquier versión posterior».
+El esquema descrito en
+[`LICENCIAMIENTO_PROPUESTO.md`](LICENCIAMIENTO_PROPUESTO.md) es una **propuesta
+en revisión**. Todavía no constituye una política institucional aprobada ni una
+concesión definitiva de licencia. Debe ser validado por las unidades jurídica
+y de transferencia tecnológica de la Universidad del Desarrollo antes de su
+adopción.
 
-Los componentes de terceros conservan sus licencias originales. La biblioteca EAGLE `diy-modules`, incorporada en los diseños, incluye un aviso **CC BY 4.0** de Miroslaw Brudnowski que se conserva. Las bibliotecas, el core ESP32 y sus artefactos compilados conservan sus respectivos términos.
+El archivo [`LICENSE`](LICENSE) existente (licencias por componente declaradas por el autor) no se modifica y sigue
+vigente mientras la revisión no concluya.
 
-Fuentes de los textos: [Open Hardware Repository / CERN](https://ohwr.org/licences/) y [GNU / Free Software Foundation](https://www.gnu.org/licenses/gpl-3.0.html).
+Mientras esa revisión no termine, no debe asumirse que los logos, marcas,
+código, documentación o datos de este repositorio pueden reutilizarse bajo las
+licencias propuestas.
 
-El hardware, el software y el firmware se proporcionan sin garantías, conforme a las licencias respectivas.
+**Aviso de uso:** los diseños, prototipos, software y firmware de este proyecto
+se proporcionan tal como están y sin garantía, conforme a la licencia
+aplicable. Su publicación no constituye certificación de seguridad,
+rendimiento ni idoneidad para un uso particular. Quien fabrique, modifique,
+integre u opere estos materiales fuera de una actividad expresamente
+supervisada por C+/UDD debe realizar su propia evaluación técnica, de
+seguridad y regulatoria. Este aviso no agrega restricciones a los derechos
+concedidos por la licencia abierta.
 
 ## Autor
 
